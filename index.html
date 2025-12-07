@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Cancer Awareness & Support  </title>
+</head>
+<body>
+    <!-- section 1  landing page start -->
+   <div class="Banner">
+    <h1>Together We Fight Cancer — Spreading Awareness & Supporting Lives</h1>
+   </div> 
+   <!-- section 1 landing page end -->
+   <!-- Section 2 contact form start -->
+   <div class="contact-section">
+<h2>Contact Us</h2>
+<form>
+    <input type="text" placeholder="Name" required >
+    <input type="text" placeholder="Email" required >
+    <textarea placeholder="Your Message..." required></textarea>
+    <button type="submit">Send Message</button>
+</form>
+   </div>
+    <!-- Section 2 contact form end -->
+     <script>
+        async function loadQuote() {
+            try {
+                let res = await fetch("https://dummyjson.com/quotes/random");
+                let data = await res.json();
+                document.getElementById("quote").innerText = `"${data[0].q}" — ${data[0].a}`;
+            } catch (error) {
+                document.getElementById("quote").innerText = "Unable to load quote right now.";
+            }
+        }
+
+        loadQuote();
+     </script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f7f7f7;
+        }
+        
+ .Banner{
+    background: url("world-cancer-day-awareness-banner-template_23-2149224564.jpg")center/cover no-repeat;
+     height: 60vh;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: black;
+    padding: 20px;
+
+
+} 
+.Banner h1{
+            font-size: 2.5rem;
+            text-align: top;
+            max-width: 800px;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+        }
+
+
+        .quote-section {
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 20px;
+            background: #fff;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .quote-section h2 {
+            color: #d63384;
+            margin-bottom: 10px;
+        }
+         #quote {
+            font-size: 1.2rem;
+            color: #444;
+            line-height: 1.6;
+        }
+
+.contact-section {
+padding: 40px  20px;
+max-width: 700px;
+margin: auto;
+background: white;
+border-radius: 10px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.contact-section h2{
+    text-align: center;
+   color: #d63384; 
+
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+input , textarea{
+    padding: 12px;
+    border:1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+
+}
+textarea{
+    height: 120px;
+    resize: none;
+
+}
+button{
+    background: #d63384;
+    color:white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: .3s;
+
+}
+button:hover{
+background: #b8286e;
+}
+
+
+@media (max-width: 768px) {
+            .banner h1 {
+                font-size: 1.8rem;
+            }
+        }
